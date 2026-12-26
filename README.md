@@ -19,20 +19,7 @@ Saat ini, saya terus mengembangkan kemampuan teknis, mengeksplorasi teknologi ba
 - 🚀 Senang bereksperimen, memecahkan masalah, dan membangun sesuatu dari ide.
 
 ## 🛠️ Teknologi yang Saya Pelajari
-
-**Bahasa Pemrograman**
-- Java
-- PHP
-- JavaScript
-- HTML & CSS
-
-**Framework dan Tools**
-- Laravel
-- Bootstrap
-- MySQL
-- Git & GitHub
-- Figma
-- Visual Studio Code
+<img src="https://skillicons.dev/icons?i=java,php,js,html,css,laravel,bootstrap,mysql,git,github,vscode,figma&theme=dark" />
 
 ## 📂 Proyek Saya
 
