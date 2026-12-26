@@ -19,6 +19,14 @@ Saat ini, saya terus mengembangkan kemampuan teknis, mengeksplorasi teknologi ba
 - 🚀 Senang bereksperimen, memecahkan masalah, dan membangun sesuatu dari ide.
 
 ## 🛠️ Teknologi yang Saya Pelajari
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bgrhaz&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bgrhaz&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
 <img src="https://skillicons.dev/icons?i=java,php,js,html,css,laravel,bootstrap,mysql,git,github,vscode,figma&theme=dark" />
 
 ## 📂 Proyek Saya
