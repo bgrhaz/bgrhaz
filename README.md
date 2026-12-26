@@ -1,16 +1,59 @@
-## Hi there 👋
+# Halo, saya Rhazmi! 👋
 
-<!--
-**bgrhaz/bgrhaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mahasiswa Teknik Informatika | Pengembang Perangkat Lunak
 
-Here are some ideas to get you started:
+Saya adalah mahasiswa Teknik Informatika di **Politeknik Caltex Riau** yang memiliki ketertarikan pada dunia pemrograman, pengembangan perangkat lunak, dan perkembangan teknologi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Saya senang mempelajari bagaimana sebuah ide dapat diwujudkan menjadi aplikasi yang bermanfaat melalui pemrograman.
+
+Saat ini, saya terus mengembangkan kemampuan teknis, mengeksplorasi teknologi baru, dan membangun berbagai proyek sebagai bagian dari perjalanan belajar saya.
+
+---
+
+## 👨‍💻 Tentang Saya
+
+- 🎓 Mahasiswa Teknik Informatika Politeknik Caltex Riau.
+- 💻 Tertarik pada pengembangan perangkat lunak dan aplikasi berbasis web.
+- 🌱 Sedang mendalami Laravel, JavaScript, Java, dan pengembangan web.
+- 🧠 Memiliki ketertarikan pada kecerdasan buatan, etika teknologi, dan masa depan hubungan manusia dengan AI.
+- 🚀 Senang bereksperimen, memecahkan masalah, dan membangun sesuatu dari ide.
+
+## 🛠️ Teknologi yang Saya Pelajari
+
+**Bahasa Pemrograman**
+- Java
+- PHP
+- JavaScript
+- HTML & CSS
+
+**Framework dan Tools**
+- Laravel
+- Bootstrap
+- MySQL
+- Git & GitHub
+- Figma
+- Visual Studio Code
+
+## 📂 Proyek Saya
+
+| Proyek | Deskripsi |
+|---|---|
+| [Dimensi Evo Hair Studio](https://github.com/bgrhaz/EvoHairStudio) | Sistem pemesanan jasa barbershop berbasis web menggunakan Laravel. |
+| [Data Warehouse](https://github.com/bgrhaz/DataWarehouse-DataPesertaDidik) | Proyek pengolahan data peserta didik dan visualisasi informasi. |
+| [Figma Prototype](https://github.com/bgrhaz/Figma-Prototype-Pelanggan) | Perancangan antarmuka dan prototipe aplikasi pelanggan. |
+
+## 💡 Di Luar Pemrograman
+
+Bagi saya, teknologi bukan sekadar kumpulan kode dan algoritma.
+
+Saya tertarik memahami bagaimana teknologi memengaruhi kehidupan manusia, bagaimana kecerdasan buatan berkembang, dan berbagai pertanyaan filosofis yang muncul seiring kemajuan teknologi.
+
+Saya percaya bahwa menjadi seorang pengembang bukan hanya tentang kemampuan menulis kode, tetapi juga tentang memahami masalah dan menciptakan solusi yang bermakna.
+
+---
+
+## 📫 Mari Terhubung!
+
+Saya terbuka untuk belajar bersama, berdiskusi, dan berkolaborasi dalam berbagai proyek teknologi.
+
+**"Terus belajar, berani bereksperimen, dan jangan berhenti bertanya."**
