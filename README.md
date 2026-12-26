@@ -40,7 +40,7 @@ Saya percaya bahwa menjadi seorang pengembang bukan hanya tentang kemampuan menu
 ---
 
 ## 📫 Mari Terhubung!
-<a href="https://instagram.com/USERNAME">
+<a href="https://instagram.com/rhazmi.dev">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
 </a>
 
