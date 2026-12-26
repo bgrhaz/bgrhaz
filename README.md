@@ -48,6 +48,7 @@ Saya percaya bahwa menjadi seorang pengembang bukan hanya tentang kemampuan menu
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
+
 Saya terbuka untuk belajar bersama, berdiskusi, dan berkolaborasi dalam berbagai proyek teknologi.
 
 **"Terus belajar, berani bereksperimen, dan jangan berhenti bertanya."**
