@@ -40,6 +40,13 @@ Saya percaya bahwa menjadi seorang pengembang bukan hanya tentang kemampuan menu
 ---
 
 ## 📫 Mari Terhubung!
+<a href="https://instagram.com/USERNAME">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+</a>
+
+<a href="https://github.com/bgrhaz">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
 Saya terbuka untuk belajar bersama, berdiskusi, dan berkolaborasi dalam berbagai proyek teknologi.
 
